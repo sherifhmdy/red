@@ -8,7 +8,7 @@ Add the theme directive immediately after `@startuml`:
 
 ```plantuml
 @startuml
-!theme red from https://raw.githubusercontent.com/sherifhmdy/red/refs/heads/main/
+!theme red from https://raw.githubusercontent.com/sherifhmdy/red/main/
 
 title Order processing
 actor Customer
