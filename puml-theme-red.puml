@@ -123,7 +123,7 @@ sequenceDiagram {
 </style>
 
 
-skinparam DefaultFontName Red
+skinparam DefaultFontName SansSerif
 skinparam BackgroundColor #FFFFFF
 skinparam roundCorner 15
 skinparam shadowing true
