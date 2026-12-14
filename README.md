@@ -4,12 +4,11 @@ A red-and-white theme for PlantUML diagrams. It is designed primarily for sequen
 
 ## Use the theme
 
-1. Download or clone this repository so that `puml-theme-red.puml` is in a directory named `red` next to your diagram file.
-2. Add the theme directive immediately after `@startuml`:
+Add the theme directive immediately after `@startuml`:
 
 ```plantuml
 @startuml
-!theme red from ./red
+!theme red from https://raw.githubusercontent.com/sherifhmdy/red/refs/heads/main/
 
 title Order processing
 actor Customer
@@ -30,7 +29,7 @@ note over Service, DB: The order is stored before the event is published.
 @enduml
 ```
 
-Change `./red` to the path of the directory containing `puml-theme-red.puml` if you keep the theme elsewhere. Render the diagram with your usual PlantUML setup.
+Render the diagram with your usual PlantUML setup.
 
 ## Theme colors
 
