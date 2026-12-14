@@ -1,0 +1,167 @@
+' =============================================================================
+' puml-theme-red.puml  -  Red look (red + white)
+'
+' USAGE:
+'     @startuml
+'     !theme red from <path to this themes folder>
+'     !include_once gvar.puml
+'
+' LABEL RULE:
+'     name drawn INSIDE the shape  -> white   (participant, collections, queue)
+'     name drawn BELOW the icon    -> black   (actor, boundary, control,
+'                                              entity, database)
+' Inside-shape fills are therefore dark enough for white text.
+'
+' TYPE COLORS (sequence diagrams):
+'     participant  red             service            (rounded, name inside)
+'     collections  seance purple   sets / lists       (rounded, name inside)
+'     queue        abbey gray      messaging / async  (rounded, name inside)
+'     actor        white / red     person             (icon, name below)
+'     boundary     plum            UI / gateway       (icon, name below)
+'     control      blue lagoon     orchestration      (icon, name below)
+'     entity       rose            domain object      (icon, name below)
+'     database     slate           storage            (icon, name below)
+'
+' Both <style> and skinparam are set: skin rose is skinparam-based, so the
+' skinparam lines make sure this theme wins over it. Remove either block if
+' you see double effects.
+' =============================================================================
+
+<style>
+root {
+  FontName Red
+  BackGroundColor #FFFFFF
+  FontColor #25282B
+  LineColor #25282B
+}
+title {
+  FontSize 19
+  FontColor E60000
+  LineThickness 0
+}
+sequenceDiagram {
+  ' --- name INSIDE the shape: white, rounded ---
+  participant {
+    BackGroundColor #E60000
+    LineColor #E60000
+    LineThickness 1
+    FontColor #FFFFFF
+    FontStyle bold
+    RoundCorner 15
+  }
+  collections {
+    BackGroundColor #9C2AA0
+    LineColor #9a1b9f
+    LineThickness 1
+    FontColor #FFFFFF
+    FontStyle bold
+    RoundCorner 15
+  }
+  queue {
+    BackGroundColor #4A4D4E
+    LineColor #2b383c
+    LineThickness 1
+    FontColor #FFFFFF
+    FontStyle bold
+    RoundCorner 15
+  }
+  ' --- name BELOW the icon: black ---
+  actor {
+    BackGroundColor #FFFFFF
+    LineColor #E60000
+    LineThickness 1.3
+    FontColor #000000
+  }
+  boundary {
+    BackGroundColor #7A3F6D
+    LineColor #782c67
+    LineThickness 1
+    FontColor #000000
+  }
+  control {
+    BackGroundColor #007C92
+    LineColor #066171
+    LineThickness 1
+    FontColor #000000
+  }
+  entity {
+    BackGroundColor #F28B82
+    LineColor #f27c72
+    LineThickness 1
+    FontColor #000000
+  }
+  database {
+    BackGroundColor #3E4A56
+    LineColor #1d3650
+    LineThickness 1
+    FontColor #000000
+  }
+  lifeLine {
+    LineColor #7E7E7E
+  }
+  arrow {
+    LineColor #25282B
+    FontColor #25282B
+  }
+  note {
+    BackGroundColor #FDECEC
+    LineColor #E60000
+    FontColor #25282B
+  }
+  group {
+    BackGroundColor #FFFFFF
+    LineColor #E60000
+  }
+  groupHeader {
+    BackGroundColor #E60000
+    FontColor #FFFFFF
+  }
+  box {
+    LineColor #E60000
+  }
+}
+</style>
+
+
+skinparam DefaultFontName Red
+skinparam BackgroundColor #FFFFFF
+skinparam roundCorner 15
+skinparam shadowing true
+
+skinparam sequence {
+  ArrowColor #25282B
+  ArrowFontColor #25282B
+  LifeLineBorderColor #7E7E7E
+  LifeLineBackgroundColor #FFFFFF
+  ParticipantBackgroundColor #E60000
+  ParticipantBorderColor #E60000
+  ParticipantFontColor #FFFFFF
+  CollectionsBackgroundColor #9C2AA0
+  CollectionsBorderColor #9C2AA0
+  CollectionsFontColor #FFFFFF
+  QueueBackgroundColor #4A4D4E
+  QueueBorderColor #4A4D4E
+  QueueFontColor #FFFFFF
+  ActorBackgroundColor #FFFFFF
+  ActorBorderColor #E60000
+  ActorFontColor #000000
+  BoundaryBackgroundColor #7A3F6D
+  BoundaryBorderColor #7A3F6D
+  BoundaryFontColor #000000
+  ControlBackgroundColor #007C92
+  ControlBorderColor #007C92
+  ControlFontColor #000000
+  EntityBackgroundColor #F28B82
+  EntityBorderColor #F28B82
+  EntityFontColor #000000
+  DatabaseBackgroundColor #3E4A56
+  DatabaseBorderColor #3E4A56
+  DatabaseFontColor #000000
+  GroupBorderColor #E60000
+  BoxBorderColor transparent
+}
+skinparam note {
+  BackgroundColor #FDECEC
+  BorderColor #E60000
+  FontColor #25282B
+}
