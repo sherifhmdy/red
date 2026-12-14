@@ -26,10 +26,10 @@
 ' skinparam lines make sure this theme wins over it. Remove either block if
 ' you see double effects.
 ' =============================================================================
-!$FONT_STACK = 'SansSerif'
+
 <style>
 root {
-  FontName $FONT_STACK
+  FontName SansSerif
   BackGroundColor #FFFFFF
   FontColor #25282B
   LineColor #25282B
